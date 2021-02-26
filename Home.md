@@ -1,6 +1,5 @@
 Welcome to the wp109b wiki!
-、、、
-<!DOCTYPE html>
+、、、<!DOCTYPE html>
 <html>
 	<head>
     	<title>Page Title</title>
@@ -13,5 +12,4 @@ Welcome to the wp109b wiki!
 <a href="https://www.w3schools.com">This is a link</a>
 
 	</body>
-</html>
-、、、
+、、、</html>
