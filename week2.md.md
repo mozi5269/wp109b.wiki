@@ -1,5 +1,5 @@
 <h1>HTML Attributes</h1>
-* All HTML elements can have attributes
+*  All HTML elements can have attributes
 <p>The href attribute of <a> specifies the URL of the page the link goes to
 <p>The src attribute of <img> specifies the path to the image to be displayed
 <p>The width and height attributes of <img> provide size information for images
