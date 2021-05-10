@@ -1,1 +1,1 @@
-<h2>HTML Attributes</h2>
+<title>HTML Attributes</title>
