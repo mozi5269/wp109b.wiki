@@ -36,4 +36,13 @@
 * \<ins> - Inserted text
 * \<sub> - Subscript text
 * \<sup> - Superscript text
-
+## 6. quotation
+## 7.comments
+## 8.color
+## 9.CSS
+## 10.link
+## 11.image
+## 12.table
+## 13.list
+## 14.block & inline
+## 15.form
