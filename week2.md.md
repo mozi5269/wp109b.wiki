@@ -25,4 +25,15 @@
 * Use **_font-family_** for text fonts
 * Use **_font-size_** for text sizes
 * Use **_text-align_** for text alignment
+## 5. formatting
+\<b> - Bold text
+\<strong> - Important text
+\<i> - Italic text
+\<em> - Emphasized text
+\<mark> - Marked text
+\<small> - Smaller text
+\<del> - Deleted text
+\<ins> - Inserted text
+\<sub> - Subscript text
+\<sup> - Superscript text
 
