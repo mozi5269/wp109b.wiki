@@ -34,8 +34,8 @@
  \<small> - Smaller text<br />
  \<del> - Deleted text<br />
  \<ins> - Inserted text<br />
-* \<sub> - Subscript text<br />
-* \<sup> - Superscript text
+ \<sub> - Subscript text<br />
+ \<sup> - Superscript text
 ## 6. quotation
 The HTML \<blockquote> element defines a section that is quoted from another source.<br />
 The HTML \<blockquote> element defines a section that is quoted from another source.
