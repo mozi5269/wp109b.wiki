@@ -18,4 +18,11 @@
 * \<hr>	Defines a thematic change in the content
 * \<br>	Inserts a single line break
 * \<pre>	Defines pre-formatted text
+## 4. style
+* Use the style attribute for styling HTML elements
+* Use background-color for background color
+* Use color for text colors
+* Use font-family for text fonts
+* Use font-size for text sizes
+* Use text-align for text alignment
 
