@@ -1,8 +1,8 @@
 # HTML
 ## 1. element
-<html>	Defines the root of an HTML document
-<body>	Defines the document's body
-<h1> to <h6>	Defines HTML headings
+* \<html>	Defines the root of an HTML document
+* \<body>	Defines the document's body
+* \<h1> to \<h6>	Defines HTML headings
 ## 2. Attributes
 * All HTML elements can have attributes
 * The **_href_** attribute of \<a> specifies the URL of the page the link goes to
