@@ -13,5 +13,9 @@
 * The **_style_** attribute is used to add styles to an element, such as color, font, size, and more
 * The **_lang_** attribute of the \<html> tag declares the language of the Web page
 * The **_title_** attribute defines some extra information about an element
-
+## 3. paragraphs
+* \<p>	Defines a paragraph
+* \<hr>	Defines a thematic change in the content
+* \<br>	Inserts a single line break
+* \<pre>	Defines pre-formatted text
 
