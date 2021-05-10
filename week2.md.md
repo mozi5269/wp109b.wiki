@@ -37,7 +37,7 @@
 * \<sub> - Subscript text
 * \<sup> - Superscript text
 ## 6. quotation
-The HTML \<blockquote> element defines a section that is quoted from another source.
+The HTML \<blockquote> element defines a section that is quoted from another source.<br />The HTML \<blockquote> element defines a section that is quoted from another source.
 ## 7.comments
 ## 8.color
 ## 9.CSS
