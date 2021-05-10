@@ -38,7 +38,11 @@
  \<sup> - Superscript text
 ## 6. quotation
 The HTML \<blockquote> element defines a section that is quoted from another source.<br />
-The HTML \<blockquote> element defines a section that is quoted from another source.
+The HTML <q> tag defines a short quotation.<br />
+The HTML <abbr> tag defines an abbreviation or an acronym, like "HTML", "CSS", "Mr.", "Dr.", "ASAP", "ATM".<br />
+The HTML <address> tag defines the contact information for the author/owner of a document or an article.<br />
+The HTML <cite> tag defines the title of a creative work.<br />
+The HTML <bdo> tag is used to override the current text direction.<br />
 ## 7.comments
 ## 8.color
 ## 9.CSS
