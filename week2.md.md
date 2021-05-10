@@ -1,5 +1,5 @@
 # HTML
-## element
+## 1. element
 * All HTML elements can have attributes
 * The **_href_** attribute of \<a> specifies the URL of the page the link goes to
 * The **_src_** attribute of \<img> specifies the path to the image to be displayed
