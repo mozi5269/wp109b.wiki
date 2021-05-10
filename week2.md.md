@@ -3,7 +3,7 @@
 * \<html>	Defines the root of an HTML document
 * \<body>	Defines the document's body
 * \<h1> to \<h6>	Defines HTML headings
-* \<p>This is a paragraph
+* \<p>Defines the paragraph
 ## 2. Attributes
 * All HTML elements can have attributes
 * The **_href_** attribute of \<a> specifies the URL of the page the link goes to
