@@ -1,6 +1,6 @@
 <h1>HTML Attributes</h1>
 <ul><p>All HTML elements can have attributes</p>
-<p>The <mark>href</mark> attribute of <a> specifies the URL of the page the link goes to
+<p><mark>The href attribute of <a> specifies the URL of the page the link goes to
 <p>The src attribute of <img> specifies the path to the image to be displayed
 <p>The width and height attributes of <img> provide size information for images
 <p>The alt attribute of <img> provides an alternate text for an image
