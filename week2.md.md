@@ -7,9 +7,9 @@
 <p>The style attribute is used to add styles to an element, such as color, font, size, and more
 <p>The lang attribute of the <html> tag declares the language of the Web page
 <p>The title attribute defines some extra information about an element</ul>
-<h1>HTML Tag Reference</h1>
-<h1>HTML Text Formatting Elements</h1>
-<h1>HTML CSS</h1>
+<h2>HTML Tag Reference
+<h2>HTML Text Formatting Elements
+<h2>HTML CSS
 
 
 
