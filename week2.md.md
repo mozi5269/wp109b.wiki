@@ -19,10 +19,10 @@
 * \<br>	Inserts a single line break
 * \<pre>	Defines pre-formatted text
 ## 4. style
-* Use the style attribute for styling HTML elements
-* Use background-color for background color
-* Use color for text colors
-* Use font-family for text fonts
-* Use font-size for text sizes
-* Use text-align for text alignment
+* Use the **_style_** attribute for styling HTML elements
+* Use **_background-color_** for background color
+* Use **_color_** for text colors
+* Use **_font-family_** for text fonts
+* Use **_font-size_** for text sizes
+* Use **_text-align_** for text alignment
 
