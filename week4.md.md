@@ -21,6 +21,8 @@ The _**overflow:**_ property has the following values:
 * left - The element floats to the left of its container
 * right - The element floats to the right of its container
 * none - The element does not float (will be displayed just where it occurs in the text). This is default
-### Website Layout
+### Opacity
+The opacity property can take a value from 0.0 - 1.0. The lower value, the more transparent
+
 
 
