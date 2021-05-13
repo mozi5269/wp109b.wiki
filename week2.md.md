@@ -6,7 +6,7 @@
  \<p>Defines the paragraph<br />
 ## 2. Attributes
  All HTML elements can have attributes<br />
- The **_href_** attribute of \<a> specifies the URL of the page the link goes to<br />
+ The ```_href_``` attribute of \<a> specifies the URL of the page the link goes to<br />
  The **_src_** attribute of \<img> specifies the path to the image to be displayed<br />
  The **_width_** and **_height_** attributes of \<img> provide size information for images<br />
  The **_alt_** attribute of \<img> provides an alternate text for an image<br />
