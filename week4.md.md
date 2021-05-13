@@ -18,6 +18,9 @@ The _**overflow:**_ property has the following values:
 * scroll - The overflow is clipped, and a scrollbar is added to see the rest of the content
 * auto - Similar to scroll, but it adds scrollbars only when necessary
 ### Float
+* left - The element floats to the left of its container
+* right - The element floats to the right of its container
+* none - The element does not float (will be displayed just where it occurs in the text). This is default
 ### Website Layout
 
 
