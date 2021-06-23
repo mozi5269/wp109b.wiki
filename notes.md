@@ -16,7 +16,7 @@
 欄位 | 作業連結
 ---|---
 homework1 | https://mozi5269.github.io/wp109b/homework/hw1.html
-homework2 | https://github.com/mozi5269/wp109b/blob/main/homework/hw2.js
+homework2 | https://github.com/mozi5269/wp109b/blob/main/homework/hw2.md
 homework3 | https://github.com/mozi5269/wp109b/blob/main/homework/hw3.js
 期中 | https://github.com/mozi5269/wp109b/wiki/notes
 期末 | https://mozi5269.github.io/wp109b/homework/ws1.html
