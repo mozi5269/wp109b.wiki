@@ -1,4 +1,4 @@
-* [首頁](https://github.com/mozi5269/wp109b/wiki/notes)
+* [筆記首頁](https://github.com/mozi5269/wp109b/wiki/notes)
 * [第一週](week1.md)
 * [第二週](week2.md)
 * [第三週](week3.md)
