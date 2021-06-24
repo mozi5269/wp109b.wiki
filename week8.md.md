@@ -1,51 +1,189 @@
-# JavaScript 
-輸出字串 console.log  
-輸出字元console.log("文字");  
-輸出數字console.log(i,j,i+j,i*j);  
-特殊字元console.log('+','-','*');  
-宣告 var ;  
-條件式 if (條件) (執行);  
-else (執行);  
-迴圈 for ( var i=1 ; i<=10 ;i++) { (執行檔); }  
-console.log("i=",i);  
-輸出 i=1.i=2.......  
-跳出迴圈 break;  
-陣列 var a=[1,2,3,4,5,6];  
-取出陣列for(var o of a) {  
-(var o of a)是指o的值等於a的值  
-多一個空格console.log("o=",o); }  
-取消空格console.log("o=%s",o); }  
-取出索引值 for(var i in a) {  
-(var i in a)是指a對i來說是第幾個數  
-console.log("a[%s]=%d",i,a[i]); }  
-輸入到陣列裡 a.push( '\t'+(i*j) )  
-輸出到外部 console.log(a.join(' ')  
-連結陣列後傳回 a.concat([6,7,8]) ( 並不改變a )  
-a = a.concat 改變a  
-加入符號 a.join('(特殊符號)')  
-從最尾端移出陣列 a.pop()  
-最前端移出 a.shift()  
-順序調換 a.reverse()  
-取出第二個到第四個之前 a.slice(2,4) [4,3]  
-陣列排序小到大 a.sort()  
-字串  
-可以直接當字元 x = "Hello"  
-可以相加 x=x+" World"  
-加法規則  
-不加" "視為數字x=3+4  
-x=7  
-x="3"+"4"  
-x=34  
-x="3+4"  
-x=3+4  
-取出特定字元 x="0123456789"  
-第三個開始拿兩個x.substr(3,2)//等於'34'  
-第四個到第七個x.substring(3,7)//等於'3456  
-取出字串長度x.length  
-取出特定字元x[5] or x.charAt(5)  
-取出unicode 代碼 char.CodeAt(5)  
-取出第幾之後的字元 x.slice(3)  
-轉成大寫a.toUpperCase()  
-轉成小寫a.toLowerCase()  
-去掉前後空白y.trim()  
-連接字串x.concat(y)  
+# _JavaScript_
+# if
+```js
+var score = 59;
+
+if (score >= 60)
+  console.log("及格");
+else
+  console.log("不及格");
+-->不及格
+
+var score = 61;
+
+if (score >= 60)
+  console.log("及格");
+else
+  console.log("不及格");
+-->及格
+```
+# for
+```js
+for (var i=1;i<=10;i++) {
+    console.log("i=", i);
+}
+-->
+i= 1
+i= 2
+i= 3
+i= 4
+i= 5
+i= 6
+i= 7
+i= 8
+i= 9
+i= 10
+
+
+for (var i=2; i<=9; i++) {
+  for (var j=2; j<=9; j++) {
+    console.log(i, '*', j, '=', i*j)
+  }
+}
+-->
+2 * 2 = 4
+2 * 3 = 6
+2 * 4 = 8
+2 * 5 = 10
+2 * 6 = 12
+2 * 7 = 14
+2 * 8 = 16
+2 * 9 = 18
+3 * 2 = 6
+3 * 3 = 9
+3 * 4 = 12
+3 * 5 = 15
+3 * 6 = 18
+3 * 7 = 21
+3 * 8 = 24
+3 * 9 = 27
+4 * 2 = 8
+4 * 3 = 12
+4 * 4 = 16
+4 * 5 = 20
+4 * 6 = 24
+4 * 7 = 28
+4 * 8 = 32
+4 * 9 = 36
+5 * 2 = 10
+5 * 3 = 15
+5 * 4 = 20
+5 * 5 = 25
+5 * 6 = 30
+5 * 7 = 35
+5 * 8 = 40
+5 * 9 = 45
+6 * 2 = 12
+6 * 3 = 18
+6 * 4 = 24
+6 * 5 = 30
+6 * 6 = 36
+6 * 7 = 42
+6 * 8 = 48
+6 * 9 = 54
+7 * 2 = 14
+7 * 3 = 21
+7 * 4 = 28
+7 * 5 = 35
+7 * 6 = 42
+7 * 7 = 49
+7 * 8 = 56
+7 * 9 = 63
+8 * 2 = 16
+8 * 3 = 24
+8 * 4 = 32
+8 * 5 = 40
+8 * 6 = 48
+8 * 7 = 56
+8 * 8 = 64
+8 * 9 = 72
+9 * 2 = 18
+9 * 3 = 27
+9 * 4 = 36
+9 * 5 = 45
+9 * 6 = 54
+9 * 7 = 63
+9 * 8 = 72
+9 * 9 = 81
+```
+# break continue (for)
+```js
+for (var i=1;i<=10;i++) {
+    if (i == 3) continue;
+    if (i == 8) break;
+    console.log("i="+i);
+}
+-->
+i=1
+i=2
+i=4
+i=5
+i=6
+i=7
+of(for)
+var a=[1,6,2,5,3,6,1];
+
+for (var o of a) {
+  console.log("o=", o);
+}
+-->
+o= 1
+o= 6
+o= 2
+o= 5
+o= 3
+o= 6
+o= 1
+each(for)
+var a=[1,6,2,5,3,6,1];
+
+for (var i in a) {
+  console.log("a[%s]=%d", i, a[i]);
+}
+-->
+a[0]=1
+a[1]=6
+a[2]=2
+a[3]=5
+a[4]=3
+a[5]=6
+a[6]=1
+```
+# while
+```js
+var i=1;
+while (i<=10) {
+  console.log("i=", i);
+  i = i + 1;
+}
+-->
+i= 1
+i= 2
+i= 3
+i= 4
+i= 5
+i= 6
+i= 7
+i= 8
+i= 9
+i= 10
+sum(while)
+var sum=0;
+var i=1;
+while (i<=10) {
+  sum = sum + i;
+  console.log("i=", i, " sum=", sum);
+  i = i + 1;
+}
+-->
+i= 1  sum= 1
+i= 2  sum= 3
+i= 3  sum= 6
+i= 4  sum= 10
+i= 5  sum= 15
+i= 6  sum= 21
+i= 7  sum= 28
+i= 8  sum= 36
+i= 9  sum= 45
+i= 10  sum= 55
+```
