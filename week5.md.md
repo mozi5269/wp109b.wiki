@@ -1,5 +1,6 @@
 ### F12 Console 直接寫程式
 ### 不用w3school了
+### _使用老師gitlab程式碼_
 ## 改內容
 ```js
 <button type="button" onclick='document.getElementById("demo").innerHTML = "Hello JavaScript!"'>Click Me!</button>
