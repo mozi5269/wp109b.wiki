@@ -1,4 +1,5 @@
 # function
+### _使用老師gitlab程式碼_
 ```js
 // 第一種寫法，直接宣告函數
 function sub(a,b) {         
