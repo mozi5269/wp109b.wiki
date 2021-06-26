@@ -679,3 +679,5 @@ P R E F O R M A T T E D T E X T
   </body>
 </html>
 ```
+# [Color](https://www.w3schools.com/colors/default.asp)
+# [Icons](https://www.w3schools.com/icons/default.asp)
