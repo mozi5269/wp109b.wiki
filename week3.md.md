@@ -1,4 +1,5 @@
 # css
+### _w3school中寫道_
 1. 寫法 body{ background-color: } ; p{ color: ; text-align: ; } ; h1{ font-family: ; font-size: ; } ;  
 被標記的內容樣式會統一  
 #代號 { 格式 }  
